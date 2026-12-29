@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Not Found - Life Lessons Deck</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='28' fill='%23121417'/%3E%3Crect x='20' y='24' width='88' height='80' rx='14' fill='%231c2026' stroke='%23d4b483' stroke-width='4'/%3E%3C/svg%3E">
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #0e1013;
+      color: #f0ebe1;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      padding: 24px;
+      text-align: center;
+    }
+    .card {
+      max-width: 440px;
+      background: #171a1f;
+      border: 1px solid #2a2f38;
+      border-radius: 18px;
+      padding: 36px 28px;
+    }
+    .code {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 3.5rem;
+      color: #d4b483;
+      line-height: 1;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 1.25rem; font-weight: 600; margin-bottom: 10px; }
+    p { color: #a7adba; font-size: 0.95rem; line-height: 1.55; margin-bottom: 24px; }
+    a {
+      display: inline-block;
+      background: #d4b483;
+      color: #14120e;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 10px 22px;
+      border-radius: 999px;
+    }
+    a:hover { opacity: 0.92; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="code">404</div>
+    <h1>Slide not found</h1>
+    <p>This path does not exist. Return to your Life Lessons Deck to continue reading.</p>
+    <a id="homeLink" href="./">Open Life Lessons Deck</a>
+  </main>
+  <script>
+    (function () {
+      var home = document.getElementById('homeLink');
+      var parts = window.location.pathname.split('/').filter(Boolean);
+      // Support GitHub Pages project sites (username.github.io/<repo>/...) and custom domains
+      if (window.location.hostname.endsWith('.github.io') && parts.length >= 2) {
+        home.href = '/' + parts[0] + '/';
+      } else {
+        home.href = '/';
+      }
+    })();
+  </script>
+</body>
+</html>
